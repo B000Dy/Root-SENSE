@@ -1,0 +1,128 @@
+    body {
+      background-color: #0f0f0f;
+      color: #ffffff;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      min-height: 100vh;
+      padding: 20px;
+    }
+	@keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+    .logo {
+      width: 550px;
+      margin-bottom: 30px;
+    }
+    .upload-card {
+      background: #1c1c1c;
+      border: 1px solid #2a2a2a;
+      border-radius: 15px;
+      padding: 40px;
+      box-shadow: 0 0 20px rgba(0, 191, 255, 0.2);
+      width: 100%;
+      max-width: 500px;
+      text-align: center;
+    }
+    .form-control {
+      background-color: #2a2a2a;
+      color: #ffffff;
+      border: none;
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .form-control::file-selector-button {
+      background-color: #00bfff;
+      color: #ffffff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    .btn-submit {
+      margin-top: 20px;
+      background-color: #00bfff;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1.1rem;
+      border-radius: 10px;
+      color: #fff;
+    }
+    .btn-submit:hover {
+      background-color: #009acd;
+    }
+    .preview-image {
+      max-width: 100%;
+      max-height: 250px;
+      border-radius: 10px;
+      border: 3px solid #444;
+      margin: 15px 0;
+      display: none;
+	  margin-left: auto;
+	  margin-right: auto;
+
+    }
+	.spinner {
+      width: 100px;
+      height: 100px;
+      border: 12px solid #222;
+      border-top: 12px solid #00bfff;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin {
+      0%   { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    .text {
+      margin-top: 20px;
+      font-size: 1.5rem;
+      color: #aaa;
+    }
+	.label {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: #00bcd4;
+    }
+
+    .confidence {
+    font-size: 1.2rem;
+    color: #cccccc;
+    }
+
+    .btn-custom {
+    background-color: #00bcd4;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 8px;
+	color: #000;
+	font-weight: 500;
+	transition: background 0.3s;
+	margin-top: 20px;
+	}
+
+	.btn-custom:hover {
+	background-color: #0097a7;
+	color: white;
+	}
+
+	.image-actions {
+	margin-top: 15px;
+	display: flex;
+	justify-content: center;
+	gap: 15px;
+	}
+
+	.image-actions a {
+	color: #00bcd4;
+	text-decoration: none;
+	transition: color 0.3s;
+	}
+
+	.image-actions a:hover {
+	color: #0097a7;
+	}
